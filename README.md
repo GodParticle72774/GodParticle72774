@@ -1,6 +1,6 @@
-# Andrew Brannan | Technical Project Lead & Software Systems Architect
+# M.A.B. (GodParticle) | Technical Project Lead & Software Systems Architect
 
-**Mark Andrew Brannan (Andrew) · Northwest Arkansas · GodParticle**
+**M.A.B. · Northwest Arkansas · GodParticle**
 
 I build tools that help engineers decide whether a change is safe to ship. My storefront and policy checks report failures where developers review code. My Windows software keeps supplier and tax records on the workstation. In forecasting and formal mathematics, I work on a related question: what evidence should a reviewer need before accepting a result?
 
