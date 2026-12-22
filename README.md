@@ -1,45 +1,46 @@
-# GodParticle · Engineering portfolio
+# Mark Andrew Brannan (Andrew)
 
-I build tools that bring checks into the places people work: design-token contrast checks in Figma, storefront linting in editors and CI, and compliance checks in local applications and APIs.
+**Systems Architect · Technical Product Lead**
 
-## Formal verification and automated theorem proving
+I build compliance tools that check sensitive records locally and hosted services that issue signed receipts. I lead product delivery from rule design and test fixtures through packaging for editors, CI and MCP clients.
 
-I contributed 11 merged Lean 4 pull requests to [Open Math Agents](https://github.com/lefttosolve2/open-math-agents). The changes formalize individual steps in three open-problem tracks.
+Computer Science senior at Southern New Hampshire University (SNHU) · Project Management for STEM · 4.0 GPA · Alpha Sigma Lambda · Expected graduation Summer 2027
 
-- **Complexity theory · P = BPP** — `ComplexityTheory.P_eq_BPP.R2`, merged December 10. [#149548](https://github.com/lefttosolve2/open-math-agents/pull/149548)
-- **Green’s Problem 62** — `Green62.green_62.R2`, merged December 4. [#149012](https://github.com/lefttosolve2/open-math-agents/pull/149012)
-- **Erdős Problem 1052** — Nine contributions to the track’s hierarchy of reductions and lemmas, merged November 28–29 (UTC). [#44154](https://github.com/lefttosolve2/open-math-agents/pull/44154), [#45904](https://github.com/lefttosolve2/open-math-agents/pull/45904), [#47689](https://github.com/lefttosolve2/open-math-agents/pull/47689), [#48518](https://github.com/lefttosolve2/open-math-agents/pull/48518), [#49361](https://github.com/lefttosolve2/open-math-agents/pull/49361), [#50457](https://github.com/lefttosolve2/open-math-agents/pull/50457), [#53605](https://github.com/lefttosolve2/open-math-agents/pull/53605), [#54387](https://github.com/lefttosolve2/open-math-agents/pull/54387), [#55549](https://github.com/lefttosolve2/open-math-agents/pull/55549)
+[Portfolio](https://godparticle72774.github.io/) · [MCP discovery](https://godparticle72774.github.io/.well-known/mcp-catalog.json) · [PyPI](https://pypi.org/project/gp-agent-chassis/) · [Open VSX](https://open-vsx.org/extension/GodParticle/shopguard-vscode) · [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=GodParticle.shopguard-vscode) · [Apify Store](https://apify.com/godparticle)
 
-## Developer tools and marketplace releases · December 2026
+## Flagship production systems
 
-- **TokenForge** exports Figma design tokens for Tailwind v4 and checks color contrast with APCA. The Figma Community plugin has an [MIT-licensed companion repository](https://github.com/GodParticle72774/tokenforge-tailwind-v4-figma) with documentation and release notes.
-- **DockPack LocalVault** packages a local-first tax compliance workstation as a Windows MSIX. [Microsoft Store](https://apps.microsoft.com/detail/9nq0n96r7hm1?hl=en-US&gl=US)
-- **ShopGuard** flags deprecated Shopify ScriptTag integrations, accessibility issues and exposed secrets in the editor. The v1.0.1 marketplace release was followed by v1.0.2. [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=GodParticle.shopguard-vscode) · [Open VSX](https://open-vsx.org/extension/GodParticle/shopguard-vscode) · [shopguard-vscode](https://github.com/GodParticle72774/shopguard-vscode)
-- **CI policy checks** bring storefront linting and pull-request governance into GitHub Actions, with SARIF output for code review. [shopguard-ci-action](https://github.com/GodParticle72774/shopguard-ci-action) · [policy-shield-action](https://github.com/GodParticle72774/policy-shield-action)
-- **M2M and MCP edge APIs** expose Form 1099 threshold lookups and Shopify migration checks through the [GodParticle 2026 Tax 1099 & Shopify ScriptTag Sunset Edge API](https://glama.ai/mcp/connectors/dev.workers.godparticle.rapid-zyla-edge-api/god-particle-2026-tax-1099-and-shopify-script-tag-sunset-edge-api) on Glama. The [m2m-x402-oracles](https://github.com/GodParticle72774/m2m-x402-oracles) gateway adds provider exclusion checks, MCP access and signed receipts.
-- **Browser and Python validators** check state filing thresholds and classify digital-asset lots locally. [Browser tools](https://godparticle72774.github.io/) · [irs-1099-2026-state-thresholds](https://github.com/GodParticle72774/irs-1099-2026-state-thresholds) · [irs-1099-da-2026-crypto-iris-pack](https://github.com/GodParticle72774/irs-1099-da-2026-crypto-iris-pack)
+| System | What it does | Access |
+| --- | --- | --- |
+| M2M x402 compliance gateway | Cloudflare Workers v2.0.0 serves MCP 2026-07-28 over Streamable HTTP. Provider and storefront checks return Ed25519 receipts with x402 on Base or Polar metering. | [Discovery](https://m2m-x402-oracles.godparticle.workers.dev/.well-known/mcp.json) · [Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.GodParticle72774%2Fm2m-x402-oracles/versions/2.0.0) |
+| Tax and compliance suite | [gp-agent-chassis](https://pypi.org/project/gp-agent-chassis/) provides shared infrastructure. [w2-obbba-2026](https://pypi.org/project/w2-obbba-2026/) checks wage records. Two registered servers expose W-2 and 1099 checks. | [w2-obbba-mcp](https://pypi.org/project/w2-obbba-mcp/) · [ec01-1099-mcp](https://pypi.org/project/ec01-1099-mcp/) |
+| ShopGuard IDE and CI | Checks Shopify Liquid for deprecated integrations, accessibility issues and exposed secrets. CI reports findings in SARIF. | [Open VSX 1.1.0](https://open-vsx.org/extension/GodParticle/shopguard-vscode) · [VS Code](https://marketplace.visualstudio.com/items?itemName=GodParticle.shopguard-vscode) · [GitHub Action](https://github.com/GodParticle72774/shopguard-ci-action) |
+| DockPack LocalVault | Windows MSIX for offline 1099 and supplier compliance checks. No telemetry. | Microsoft Store · `9NQ0N96R7HM1` |
+| Apify compliance and intelligence | Nine Server Actors cover policy, public records and commerce. Each exposes OpenAPI 3.1 and an MCP endpoint on Standby. | [Store](https://apify.com/godparticle) · [Endpoint catalog](https://godparticle72774.github.io/.well-known/mcp-catalog.json) |
+| Browser, design and game tools | Frostline tracks refrigerant leaks in Chrome and Edge. TokenForge exports Figma design tokens to Tailwind v4. Touch Gesture Recorder captures input for Godot. | [Frostline privacy](https://github.com/GodParticle72774/frostline-privacy) · [TokenForge on Figma Community — companion docs](https://github.com/GodParticle72774/tokenforge-tailwind-v4-figma) · [Godot tool](https://godparticle72774.itch.io/godparticle-godot-touch-gesture-recorder-pro) |
 
-### Apify Store actors
+## Engineering principles and standards
 
-- [Agent Shield](https://apify.com/godparticle/agent-shield) — Scans agent inputs for prompt injection and hidden Unicode.
-- [PR Policy Gate](https://apify.com/godparticle/policy-gate) — Audits CI configuration, exposed secrets and license policy.
-- [OFAC SDN & UN Sanctions Fuzzy Screener](https://apify.com/godparticle/ofac-global-sanctions-screener) — Matches names against sanctions lists.
-- [GovCon intelligence](https://apify.com/godparticle/govcon-sam-usaspending-intel) — Collects opportunities, awards and grants from SAM.gov, USAspending and Grants.gov.
-- [SEC EDGAR structured extractor](https://apify.com/godparticle/sec-edgar-filings-extractor) — Extracts structured records from Form D, 8-K and 10-K filings.
-- [Shopify March 2027 ScriptTag Sunset Lead Finder](https://apify.com/godparticle/shopify-sunset-lead-finder) — Identifies storefronts using legacy integrations.
-- [Shopify App Store Intelligence & Reviews Scraper](https://apify.com/godparticle/shopify-app-store-intel) — Collects app listings and merchant reviews.
-- [NPI & HHS OIG LEIE Exclusion Verifier](https://apify.com/godparticle/npi-oig-provider-verifier) — Cross-checks provider identifiers against exclusion records.
-- [Domain deliverability audit](https://apify.com/godparticle/domain-deliverability-audit) — Checks DNS and email authentication records.
+- Keep browser validation zero-egress. Send data to hosted services only through explicit client requests.
+- Version statutory rules and schemas. Test threshold boundaries against fixed examples.
+- Use SHA-256 for artifact integrity and track signature migration against [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final).
+- Prefer MIT and other permissive dependencies. Automate tests, manifest checks and package preflight before release.
 
-## AI security, red-teaming and quantitative ML
+## Architecture snapshot
 
-- **Gray Swan Arena** — Placed 27th with 100.862 points in Wave 1 of the adversarial fine-tuning competition. Competing in Wave 2.
-- **Apart Research** — Contributed to a team submission for the Volt Typhoon threat intelligence sprint.
-- **CrunchDAO** — Built an automated quantitative ML pipeline for `datacrunch-2` and prepared CUDA modeling infrastructure for the biomedical `broad-liver-1` track.
-- **Metaculus** — Built a [forecasting engine](https://github.com/GodParticle72774/Metaculus) that combines forecasts in log-odds space and uses Platt calibration to adjust predicted probabilities.
+```text
+IDE extensions and MCP clients
+  ├─ Official MCP Registry ─┬─ PyPI → W-2 and 1099 servers → gp-agent-chassis
+  │                         └─ Cloudflare Worker → metered checks → signed receipts
+  └─ Apify Store → Standby Actors → /mcp
+```
 
-## Runtime systems and coursework
+Install the local servers with `python -m pip install w2-obbba-mcp==1.0.0 ec01-1099-mcp==1.0.0`.
 
-- **Scala / ZIO** — Proposed reducing child-fiber allocation on the live timeout path. [Upstream pull request](https://github.com/zio/zio/pull/11536)
-- **Gensyn Delphi** — Built an oracle miner that submits evidence-backed market evaluations.
-- **Southern New Hampshire University** — Pursuing a BS in Project Management for STEM with computer science coursework. My [coursework portfolio](https://github.com/GodParticle72774/SNHU_CS_Portfolio) includes C++ data structures, secure software design, systems analysis and agile project leadership.
+## Core technical stack
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, C++, GDScript |
+| Protocols and cloud | MCP, JSON-RPC, OpenAPI 3.1, x402, Cloudflare Workers, Apify |
+| Tooling and distribution | GitHub Actions, SARIF, PyPI, VS Code, Open VSX, MSIX |
