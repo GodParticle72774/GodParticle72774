@@ -1,46 +1,27 @@
-# M.A.B. · GodParticle
+# GodParticle · Developer tools
 
-**Systems Architect · Technical Product Lead**
+Check a sample in your browser or connect a local validator to an MCP client. The [browser playgrounds](https://godparticle72774.github.io/) run with `connect-src 'none'` and keep inputs in the tab. Try [certificate checks](https://godparticle72774.github.io/playgrounds/cert-airlock-100/), [invoice XML](https://godparticle72774.github.io/playgrounds/einvoice/) or [1099 records](https://godparticle72774.github.io/playgrounds/ec01/).
 
-I build compliance tools that check sensitive records locally and hosted services that issue signed receipts. I lead product delivery from rule design and test fixtures through packaging for editors, CI and MCP clients.
+## Local validators
 
-Computer Science senior at Southern New Hampshire University (SNHU) · Project Management for STEM · 4.0 GPA · Alpha Sigma Lambda · Expected graduation Summer 2027
-
-[Portfolio](https://godparticle72774.github.io/) · [MCP discovery](https://godparticle72774.github.io/.well-known/mcp-catalog.json) · [PyPI](https://pypi.org/project/gp-agent-chassis/) · [Open VSX](https://open-vsx.org/extension/GodParticle/shopguard-vscode) · [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=GodParticle.shopguard-vscode) · [Apify Store](https://apify.com/godparticle)
-
-## Flagship production systems
-
-| System | What it does | Access |
+| Task | PyPI release | Official MCP Registry |
 | --- | --- | --- |
-| M2M x402 compliance gateway | Cloudflare Workers v2.0.0 serves MCP 2026-07-28 over Streamable HTTP. Provider and storefront checks return Ed25519 receipts with x402 on Base or Polar metering. | [Discovery](https://m2m-x402-oracles.godparticle.workers.dev/.well-known/mcp.json) · [Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.GodParticle72774%2Fm2m-x402-oracles/versions/2.0.0) |
-| Tax and compliance suite | Two MCP servers expose 21 tools. EC-01 v1.1.0 provides 14 for 2026 1099-NEC and IRIS checks across all 50 states and DC, plus 2027 state paid family and medical leave (PFML) estimates. The W-2 server provides seven wage-record tools. | [ec01-1099-mcp v1.1.0](https://pypi.org/project/ec01-1099-mcp/1.1.0/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.GodParticle72774%2Fec01-1099-mcp/versions/1.1.0) · [w2-obbba-mcp](https://pypi.org/project/w2-obbba-mcp/) · [w2-obbba-2026](https://pypi.org/project/w2-obbba-2026/) · [gp-agent-chassis](https://pypi.org/project/gp-agent-chassis/) |
-| ShopGuard v1.2.0 | The extension and CLI run deterministic Shopify App Security Preflight checks for January 1 and 15, 2027, alongside 38 ScriptTag sunset checks. They also flag accessibility issues and exposed secrets. The separate CI action reports findings in SARIF. | [VS Code](https://marketplace.visualstudio.com/items?itemName=GodParticle.shopguard-vscode) · [Open VSX](https://open-vsx.org/extension/GodParticle/shopguard-vscode) · [shopguard-cli@1.2.0](https://registry.npmjs.org/shopguard-cli/1.2.0) · [GitHub Action](https://github.com/GodParticle72774/shopguard-ci-action) |
-| DockPack LocalVault | Windows MSIX for offline 1099 and supplier compliance checks. No telemetry. | Microsoft Store · `9NQ0N96R7HM1` |
-| Apify compliance and intelligence | Nine Server Actors cover policy, public records and commerce. Each exposes OpenAPI 3.1 and an MCP endpoint on Standby. | [Store](https://apify.com/godparticle) · [Endpoint catalog](https://godparticle72774.github.io/.well-known/mcp-catalog.json) |
-| Browser, design and game tools | Frostline tracks refrigerant leaks in Chrome and Edge. TokenForge exports Figma design tokens to Tailwind v4. Touch Gesture Recorder captures input for Godot. | [Frostline privacy](https://github.com/GodParticle72774/frostline-privacy) · [TokenForge on Figma Community — companion docs](https://github.com/GodParticle72774/tokenforge-tailwind-v4-figma) · [Godot tool](https://godparticle72774.itch.io/godparticle-godot-touch-gesture-recorder-pro) |
+| Check certificates and export fleet findings | [cert-airlock-100 1.0.0](https://pypi.org/project/cert-airlock-100/1.0.0/) | [Registry definition](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.GodParticle72774%2Fcert-airlock-100/versions/1.0.0) |
+| Validate invoice XML and reconcile totals | [gp-einvoice-mcp 1.0.0](https://pypi.org/project/gp-einvoice-mcp/1.0.0/) | [Registry definition](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.GodParticle72774%2Fgp-einvoice-mcp/versions/1.0.0) |
+| Check 1099 records and IRIS exports | [ec01-1099-mcp 1.2.0](https://pypi.org/project/ec01-1099-mcp/1.2.0/) | [Registry definition](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.GodParticle72774%2Fec01-1099-mcp/versions/1.2.0) |
+| Check wage records and reconcile W-2 batches | [w2-obbba-mcp 1.0.1](https://pypi.org/project/w2-obbba-mcp/1.0.1/) | [Registry definition](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.GodParticle72774%2Fw2-obbba-mcp/versions/1.0.1) |
 
-## Engineering principles and standards
+The four servers above, the [shared runtime 1.0.1](https://pypi.org/project/gp-agent-chassis/1.0.1/) (`gp-agent-chassis`) and [w2-obbba-2026 1.0.1](https://pypi.org/project/w2-obbba-2026/1.0.1/) ship with PEP 740 provenance from GitHub Actions via OIDC. The standalone [irs-1099-2026 1.0.0](https://pypi.org/project/irs-1099-2026/1.0.0/) package provides 1099 rules.
 
-- Keep browser validation zero-egress. Send data to hosted services only through explicit client requests.
-- Version statutory rules and schemas. Test threshold boundaries against fixed examples.
-- Use SHA-256 for artifact integrity and track signature migration against [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final).
-- Prefer MIT and other permissive dependencies. Automate tests, manifest checks and package preflight before release.
+## Hosted services and discovery
 
-## Architecture snapshot
+- [m2m-x402-oracles 2.0.0](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.GodParticle72774%2Fm2m-x402-oracles/versions/2.0.0) is the fifth Official MCP Registry entry. This [Cloudflare Worker](https://m2m-x402-oracles.godparticle.workers.dev/.well-known/mcp.json) processes remote requests, signs receipts with Ed25519 and publishes five discovery routes under `/.well-known/`.
+- [Nine Apify Actors](https://apify.com/godparticle) expose Standby MCP endpoints. See the [machine-readable catalog](https://godparticle72774.github.io/.well-known/mcp-catalog.json) and [llms.txt](https://godparticle72774.github.io/llms.txt).
+- [compliance-agent-skills](https://github.com/GodParticle72774/compliance-agent-skills) provides MIT-licensed skills for skills.sh and a Gemini CLI extension with `gemini-extension.json`.
 
-```text
-IDE extensions and MCP clients
-  ├─ Official MCP Registry ─┬─ PyPI → W-2 and 1099 servers → gp-agent-chassis
-  │                         └─ Cloudflare Worker → metered checks → signed receipts
-  └─ Apify Store → Standby Actors → /mcp
-```
+## Editors, CI and desktop tools
 
-Install the local servers with `python -m pip install w2-obbba-mcp==1.0.0 ec01-1099-mcp==1.1.0`.
-
-## Core technical stack
-
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, C++, GDScript |
-| Protocols and cloud | MCP, JSON-RPC, OpenAPI 3.1, x402, Cloudflare Workers, Apify |
-| Tooling and distribution | GitHub Actions, SARIF, PyPI, VS Code, Open VSX, MSIX |
+- **ShopGuard 1.2.0** checks Shopify integrations in [VS Code](https://marketplace.visualstudio.com/items?itemName=GodParticle.shopguard-vscode), [Open VSX](https://open-vsx.org/extension/GodParticle/shopguard-vscode) and the [npm CLI](https://registry.npmjs.org/shopguard-cli/1.2.0).
+- Three GitHub Marketplace Actions cover [ShopGuard](https://github.com/GodParticle72774/shopguard-ci-action), [Policy Shield](https://github.com/GodParticle72774/policy-shield-action) and [1099 IRIS](https://github.com/GodParticle72774/irs-iris-1099-ci-action).
+- [DockPack LocalVault 0.1.1.0](https://apps.microsoft.com/detail/9NQ0N96R7HM1) runs offline checks on Windows.
+- [Camera QA](https://godparticle72774.itch.io/godparticle-camera-qa-occlusion-pro-godot-43-48) and [Touch Gesture Recorder](https://godparticle72774.itch.io/godparticle-godot-touch-gesture-recorder-pro) help Godot developers test scenes and input.
